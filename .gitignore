@@ -1,0 +1,49 @@
+
+# Python cache and generated files
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Build and packaging
+build/
+dist/
+wheels/
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# IDE and editor files
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Local application vector database
+/chroma_db/
+
+# Other generated local storage
+/resources/vectorstore/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Backup ChromaDB
+/chroma_db_before_classification_fix/
+
+# Sensitive HR dataset
+/resources/data/hr/hr_data.csv
